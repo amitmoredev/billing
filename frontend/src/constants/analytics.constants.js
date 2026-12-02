@@ -16,7 +16,7 @@ export const PERIOD_MODES = [
  * a blank rate means "not known", and the figures that need it stay empty.
  */
 export const ASSUMPTION_FIELDS = [
-  { name: 'pfTarget', label: 'Target power factor', step: '0.01', min: 0.5, max: 1, defaultValue: 0.95 },
+  { name: 'pfTarget', label: 'Target power factor', step: '0.001', min: 0.5, max: 1, defaultValue: 0.95 },
   { name: 'highMdPct', label: 'High MD from', unit: '% of CD', min: 50, max: 100, defaultValue: 90 },
   { name: 'spikePct', label: 'Sudden jump in kWh', unit: '% MoM', min: 1, max: 500, defaultValue: 20 },
   { name: 'cdMarginPct', label: 'Headroom over peak MD', unit: '%', min: 0, max: 50, defaultValue: 10 },
